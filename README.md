@@ -8,6 +8,7 @@ ASUS scripts for banix: keyboard backlight of TUF laptops through ATKACPI, no AS
 | version | 0.1.0 |
 | category | vendor |
 | vendor | asus |
+| files | `asus/kbcolors.ps1` |
 | depends | [vendor][] |
 | license | MIT |
 
@@ -23,7 +24,7 @@ batget install asus
 
 ## Status
 
-The code follows the second banix calling convention. No release yet.
+Works. The code follows the second banix calling convention; output and exit codes match the first version.
 
 ## License
 

@@ -8,6 +8,7 @@
 | version | 0.1.0 |
 | category | vendor |
 | vendor | asus |
+| files | `asus/kbcolors.ps1` |
 | depends | [vendor][] |
 | license | MIT |
 
@@ -23,7 +24,7 @@ batget install asus
 
 ## Состояние
 
-Код переведён на второе соглашение о вызове banix. Релиза пока нет.
+Работает. Код следует второму соглашению о вызове banix; вывод и коды выхода совпадают с первой версией.
 
 ## Лицензия
 
